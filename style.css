@@ -1,0 +1,105 @@
+body {
+  background-color: #eeb2a8;
+   font-family: "Segoe UI", Arial, sans-serif;
+}
+body {
+  background: linear-gradient(135deg, #eeb2a8, #f7d6e0);
+}
+
+
+.title::before {
+  content: "🐾 ";
+}
+
+.title::after {
+  content: " 🐾";
+}
+
+/*Titel*/
+
+h1, h2 {
+  font-size: 35px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: "Comic Sans MS", cursive;
+}
+
+
+h1, {
+  font-family: "Comic Sans MS", cursive;
+}
+
+
+/*color of p*/
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgba(9, 3, 49, 0.942);
+  font-variant: small-caps;
+}
+
+
+/*Pictures*/
+
+img {
+  border: 3px solid #5f2469;
+}
+
+img:hover {
+  box-shadow: 0 0 20px #7a327b;
+}
+  img {
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(93, 13, 13, 0.2);
+}
+img {
+  transition: 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+
+/*style ul li*/
+li {
+  margin: 8px 0;
+}
+ul {
+  max-width: 400px;
+  margin: auto;
+}
+
+
+li {
+  font-size: 18px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 10px 0;
+  padding: 10px 15px;
+  background: #ef91e4;
+  border-left: 5px solid darkslateblue;
+  border-radius: 6px;
+  font-size: 18px;
+}
+
+ul li::before {
+  content: "🐾 ";
+}
+
+
+ul {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  font-size: 19px;
+}
+
+
+
